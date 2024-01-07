@@ -10,5 +10,5 @@ Welcome to the Resources-Sch wiki!
 
 <img width="1752" alt="proj" src="https://github.com/zabloncharles/Resources-Sch/assets/74889517/b061c53b-384c-4259-92fb-be40e16fcf64">
 
-![artificial-book](https://github.com/zabloncharles/Resources-Sch/assets/74889517/fd1c5bc6-e9aa-45e3-b8d3-827d200269ae)
+
 
