@@ -10,3 +10,4 @@ Welcome to the Resources-Sch wiki!
 
 <img width="1752" alt="proj" src="https://github.com/zabloncharles/Resources-Sch/assets/74889517/b061c53b-384c-4259-92fb-be40e16fcf64">
 
+![artificial-book](https://github.com/zabloncharles/Resources-Sch/assets/74889517/fa1eec60-dc8a-4b78-9100-3345c02cd676)
