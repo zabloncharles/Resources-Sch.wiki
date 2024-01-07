@@ -1,4 +1,8 @@
 Welcome to the Resources-Sch wiki!
 
 <img width="1752" alt="proj" src="https://github.com/zabloncharles/Resources-Sch/assets/74889517/cc68ae2d-024d-44a8-a6bb-9f5bb77dfa7d">
-![armor](https://github.com/zabloncharles/Resources-Sch/assets/74889517/31389eae-1a50-4e70-a5d9-8878490df0c7)
+
+
+
+
+<img width="1752" alt="proj" src="https://github.com/zabloncharles/Resources-Sch/assets/74889517/31389eae-1a50-4e70-a5d9-8878490df0c7">
